@@ -31,3 +31,12 @@ Minha trajetória também passa pela **eletrotécnica**, pela **robótica com Ar
 - **Instagram:** [@adalbertotsantana](https://www.instagram.com/adalbertotsantana/)
 
 > **Educação que forma, inspira e transforma.**
+
+
+## Projetos didáticos recentes
+
+Três projetos pequenos, funcionais e feitos para apresentar em aula ou entrevista — cada um com README explicando o problema, como rodar e os próximos passos:
+
+- 📚 **[API de Catálogo de Cursos](https://github.com/Adalberto91/api-catalogo-cursos)** — API REST em Node.js puro, CRUD completo, validação e testes automatizados (`npm start` / `npm test`).
+- 📝 **[Relatório de Notas da Turma](https://github.com/Adalberto91/relatorio-notas-turma)** — Python para o professor: lê um CSV de notas, calcula médias e gera o relatório da turma (`python notas.py dados_exemplo.csv`).
+- 🌡️ **[Monitor de Temperatura com Arduino](https://github.com/Adalberto91/arduino-monitor-temperatura)** — robótica didática com sensor LM35, LED de alerta, explicação do circuito e caminho de simulação.
