@@ -8,35 +8,31 @@ Minha trajetória também passa pela **eletrotécnica**, pela **robótica com Ar
 
 - Desenvolvimento de sistemas e programação
 - Desenvolvimento web, backend e APIs
-- Ferramentas digitais para apoiar a sala de aula
-- Robótica educacional e Arduino
-- Eletrotécnica aplicada à prática
+- Banco de dados e lógica de programação
+- Projetos práticos, hackathons e desafios em equipe
 
 ## Tecnologias
 
-- **Linguagens:** Java, Python e JavaScript
+- **Linguagens:** JavaScript e Python
+- **Backend:** Node.js
 - **Web:** HTML e CSS
-- **Ferramentas:** Git e GitHub
-- **Estudando:** Flutter e DevOps
+- **Dados e ferramentas:** SQL, Git e GitHub
+- **Em estudo:** Flutter e DevOps
 
-## Em destaque
+## Projetos em destaque
 
-- **[Hackathon DevConnect — FlixDev](https://github.com/Adalberto91/hackathon-devconnect-flixdev)** — projeto educacional de hackathon para ensinar backend, APIs e colaboração entre equipes em um ambiente simulado de desenvolvimento.
-- **[SENAI 2026](https://github.com/Adalberto91/senai-2026)** — ferramentas e projetos de sala de aula, incluindo o sorteador de alunos usado nas dinâmicas das aulas.
-- **[Portfólio](https://github.com/Adalberto91/portfolio)** — página pessoal com minhas áreas de atuação, tecnologias e canais de contato.
+- **[Hacker x Cracker: O Cofre Digital](https://github.com/Adalberto91/hacker-x-cracker-cofre-digital)** — jogo educacional de Banco de Dados: missões de SQL para abrir o cofre da empresa fictícia Candrix. [▶ Jogar online](https://hacker-x-cracker-cofre-digital.onrender.com)
+- **[Portfólio pessoal](https://adalberto91.github.io/portfolio/)** — minha página com projetos, trajetória e contato. [Repositório](https://github.com/Adalberto91/portfolio)
+- **[Hackathon: Jovens que Constroem](https://github.com/Adalberto91/hackathon-jovens-que-constroem)** — material do hackathon de Desenvolvimento de Sistemas (turmas 2025-2026).
+- **[SENAI 2026 — Banco de Dados](https://github.com/Adalberto91/senai-2026-banco-de-dados)** — materiais e exercícios de Banco de Dados para as turmas de 2026.
+- **[API Catálogo de Cursos](https://github.com/Adalberto91/api-catalogo-cursos)** — API REST em Node.js puro, com testes automatizados.
 
-## Vamos conversar
+## Contato
 
-- **LinkedIn:** [Adalberto Santana](https://www.linkedin.com/in/adalberto-santana-4a475196/)
-- **Instagram:** [@adalbertotsantana](https://www.instagram.com/adalbertotsantana/)
+- 💼 LinkedIn: [adalberto-santana](https://www.linkedin.com/in/adalberto-santana)
+- 📸 Instagram: [@adalbertotsantana](https://www.instagram.com/adalbertotsantana)
+- 🌐 Portfólio: [adalberto91.github.io/portfolio](https://adalberto91.github.io/portfolio/)
 
-> **Educação que forma, inspira e transforma.**
+---
 
-
-## Projetos didáticos recentes
-
-Três projetos pequenos, funcionais e feitos para apresentar em aula ou entrevista — cada um com README explicando o problema, como rodar e os próximos passos:
-
-- 📚 **[API de Catálogo de Cursos](https://github.com/Adalberto91/api-catalogo-cursos)** — API REST em Node.js puro, CRUD completo, validação e testes automatizados (`npm start` / `npm test`).
-- 📝 **[Relatório de Notas da Turma](https://github.com/Adalberto91/relatorio-notas-turma)** — Python para o professor: lê um CSV de notas, calcula médias e gera o relatório da turma (`python notas.py dados_exemplo.csv`).
-- 🌡️ **[Monitor de Temperatura com Arduino](https://github.com/Adalberto91/arduino-monitor-temperatura)** — robótica didática com sensor LM35, LED de alerta, explicação do circuito e caminho de simulação.
+*Adalberto Santana — professor, desenvolvedor e eterno aprendiz. Salvador, Bahia.*
